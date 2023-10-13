@@ -3,7 +3,7 @@
 
 As installing this package on the Linux operating systems can be challenging, we provide the following installation guide to help you navigate this process with ease. 
 
-Based on our testing and experience, we recommend using Ubuntu 20.04.6 LTS with x84_64 architecture, as we can confirm its compatibility with our program's need as of today (April 20th, 2023). 
+Based on our testing and experience, we recommend using Ubuntu 22.04.3 LTS with x84_64 architecture, as we can confirm its compatibility with our program's need as of today (October 13th, 2023). 
 
 ## Prerequisite
 
